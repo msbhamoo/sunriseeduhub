@@ -1,0 +1,47 @@
+User-agent: *
+Allow: /
+Allow: /index.php
+Allow: /about.php
+Allow: /admissions.php
+Allow: /contact.php
+Allow: /blogs.php
+Allow: /achievements.php
+Allow: /resources.php
+Allow: /school/
+Allow: /college/
+Allow: /pharmacy/
+Allow: /foundation/
+
+# Disallow admin and sensitive areas
+Disallow: /admin/
+Disallow: /includes/
+Disallow: /assets/private/
+Disallow: /backup/
+Disallow: /cgi-bin/
+Disallow: /*?*
+Disallow: /*/wp-admin/
+Disallow: /*/wp-includes/
+
+# Allow CSS, JS, and Images
+Allow: /assets/css/
+Allow: /assets/js/
+Allow: /assets/images/
+Allow: /public/images/
+Allow: /*.css$
+Allow: /*.js$
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.png$
+Allow: /*.gif$
+Allow: /*.svg$
+Allow: /*.webp$
+
+# Crawl-delay for heavy crawlers
+Crawl-delay: 10
+
+# Sitemaps for all sections
+Sitemap: https://www.sunriseeduhub.com/sitemap.xml
+Sitemap: https://www.sunriseeduhub.com/school/sitemap.xml
+Sitemap: https://www.sunriseeduhub.com/college/sitemap.xml
+Sitemap: https://www.sunriseeduhub.com/pharmacy/sitemap.xml
+Sitemap: https://www.sunriseeduhub.com/foundation/sitemap.xml

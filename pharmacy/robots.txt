@@ -1,0 +1,42 @@
+User-agent: *
+Allow: /
+Allow: /index.php
+Allow: /about.php
+Allow: /courses.php
+Allow: /admissions.php
+Allow: /facilities.php
+Allow: /contact.php
+Allow: /blogs.php
+Allow: /faculty.php
+Allow: /placements.php
+Allow: /resources.php
+
+# Disallow admin and sensitive areas
+Disallow: /admin/
+Disallow: /includes/
+Disallow: /assets/private/
+Disallow: /backup/
+Disallow: /cgi-bin/
+Disallow: /*?*
+Disallow: /*/wp-admin/
+Disallow: /*/wp-includes/
+
+# Allow CSS, JS, and Images
+Allow: /assets/css/
+Allow: /assets/js/
+Allow: /assets/images/
+Allow: /public/images/
+Allow: /*.css$
+Allow: /*.js$
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.png$
+Allow: /*.gif$
+Allow: /*.svg$
+Allow: /*.webp$
+
+# Crawl-delay for heavy crawlers
+Crawl-delay: 10
+
+# Sitemap location
+Sitemap: https://www.sunriseeduhub.com/sitemap.xml

@@ -1,0 +1,102 @@
+/* Responsive Styles */
+
+/* Large devices (desktops, less than 1200px) */
+@media (max-width: 1199.98px) {
+    .hero-section {
+        min-height: 500px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .sanskrit-text {
+        font-size: 1.3rem;
+    }
+}
+
+/* Medium devices (tablets, less than 992px) */
+@media (max-width: 991.98px) {
+    .hero-section {
+        min-height: 400px;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .sanskrit-text {
+        font-size: 1.1rem;
+    }
+
+    .navbar-brand img {
+        height: 40px !important;
+    }
+
+    .school-name {
+        font-size: 1.2rem !important;
+    }
+}
+
+/* Small devices (landscape phones, less than 768px) */
+@media (max-width: 767.98px) {
+    .hero-section {
+        min-height: 300px;
+    }
+
+    .hero-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .achievement-card {
+        margin-bottom: 1rem;
+    }
+
+    .why-us-card {
+        margin-bottom: 1rem;
+    }
+
+    .gallery-item {
+        margin-bottom: 1rem;
+    }
+
+    .testimonial-card {
+        margin-bottom: 1rem;
+    }
+
+    .top-bar {
+        font-size: 0.8rem;
+    }
+}
+
+/* Extra small devices (portrait phones, less than 576px) */
+@media (max-width: 575.98px) {
+    .hero-content h1 {
+        font-size: 1.5rem;
+    }
+
+    .sanskrit-text {
+        font-size: 1rem;
+    }
+
+    .navbar-brand img {
+        height: 35px !important;
+    }
+
+    .school-name {
+        font-size: 1rem !important;
+    }
+
+    .btn-lg {
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+    }
+}
